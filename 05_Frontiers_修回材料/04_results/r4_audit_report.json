@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "paragraphs_matched": 162,
+  "tables_matched": 8,
+  "blue_color_violations": {},
+  "banned_phrase_hits": [],
+  "verified_numeric_checks": 9
+}
